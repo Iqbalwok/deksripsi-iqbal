@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iqbal Adityajaya — My Personal Story</title>
+  <meta name="description" content="Website personal blog dan deskripsi diri Iqbal Adityajaya — IT Support Specialist & Mahasiswa Teknik Informatika Universitas Insan Pembangunan Indonesia, disusun untuk mata kuliah Komunikasi Profesional.">
+  <meta name="author" content="Iqbal Adityajaya">
+  <meta name="keywords" content="Iqbal Adityajaya, Personal Website, Komunikasi Profesional, Teknik Informatika, IT Support Specialist, Universitas Insan Pembangunan Indonesia">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Iqbal Adityajaya — My Personal Story">
+  <meta property="og:description" content="Mengenal diri, membangun komunikasi, dan terus berkembang menjadi pribadi yang lebih baik.">
+  <meta property="og:image" content="assets/images/profile-placeholder.svg">
+  <meta property="og:locale" content="id_ID">
+
+  <!-- Custom Favicon (Relative path untuk kompatibilitas GitHub Pages) -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Fonts: Manrope (Headings) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Prevent flash of wrong theme before CSS renders -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('iqbal-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {
+        /* Fallback default light theme */
+      }
+    })();
+  </script>
+
+  <!-- Stylesheets (Relative paths) -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Scripts (Deferred) -->
+  <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script defer src="js/profile.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <!-- Aksesibilitas: Skip Link -->
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container navbar">
+      <a href="#home" class="brand-logo" aria-label="Iqbal Adityajaya — Kembali ke atas">
+        <span id="brand-text">iqbal.</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <ul class="nav-list" id="desktop-nav-list">
+          <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#tentang" class="nav-link" data-section="tentang">Tentang Saya</a></li>
+          <li><a href="#konsep-diri" class="nav-link" data-section="konsep-diri">Konsep Diri</a></li>
+          <li><a href="#komunikasi" class="nav-link" data-section="komunikasi">Komunikasi</a></li>
+          <li><a href="#perjalanan" class="nav-link" data-section="perjalanan">Perjalanan</a></li>
+          <li><a href="#galeri" class="nav-link" data-section="galeri">Galeri</a></li>
+          <li><a href="#tujuan" class="nav-link" data-section="tujuan">Tujuan</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions (Theme Toggle & Mobile Hamburger) -->
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Aktifkan mode gelap"
+          aria-pressed="false"
+          title="Ubah tema tampilan"
+        >
+          <i data-lucide="moon" class="icon-moon" aria-hidden="true"></i>
+          <i data-lucide="sun" class="icon-sun" aria-hidden="true"></i>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <i data-lucide="menu" class="icon-menu" aria-hidden="true"></i>
+          <i data-lucide="x" class="icon-close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Compact Mobile Drawer & Backdrop -->
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menu navigasi mobile" aria-hidden="true">
+      <div class="mobile-drawer__header">
+        <span class="mobile-drawer__label">Navigasi</span>
+        <span class="mobile-drawer__course" id="drawer-course-tag">Komunikasi Profesional</span>
+      </div>
+      <ul class="mobile-nav-list" id="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link is-active" data-section="home">Home</a></li>
+        <li><a href="#tentang" class="mobile-nav-link" data-section="tentang">Tentang Saya</a></li>
+        <li><a href="#konsep-diri" class="mobile-nav-link" data-section="konsep-diri">Konsep Diri</a></li>
+        <li><a href="#komunikasi" class="mobile-nav-link" data-section="komunikasi">Komunikasi</a></li>
+        <li><a href="#perjalanan" class="mobile-nav-link" data-section="perjalanan">Perjalanan</a></li>
+        <li><a href="#galeri" class="mobile-nav-link" data-section="galeri">Galeri</a></li>
+        <li><a href="#tujuan" class="mobile-nav-link" data-section="tujuan">Tujuan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-ambient" aria-hidden="true">
+        <span class="hero-orb hero-orb--one"></span>
+        <span class="hero-orb hero-orb--two"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow reveal-hero" id="hero-eyebrow">WELCOME TO MY PERSONAL SPACE</p>
+          <h1 class="hero-title reveal-hero">
+            <span class="hero-title__greeting" id="hero-greeting">Hi, I'm</span>
+            <span class="hero-title__name" id="hero-name">Iqbal Adityajaya.</span>
+          </h1>
+          <p class="hero-subtitle reveal-hero" id="hero-subtitle">
+            IT Support Specialist &amp; Information Technology Student.
+          </p>
+          <blockquote class="hero-description reveal-hero" id="hero-description">
+            "Mengenal diri, membangun komunikasi, dan terus berkembang menjadi pribadi yang lebih baik."
+          </blockquote>
+
+          <div class="hero-cta reveal-hero">
+            <a href="#tentang" class="btn btn--primary" id="hero-btn-primary">
+              <span>Kenali Saya</span>
+              <i data-lucide="arrow-down-right" aria-hidden="true"></i>
+            </a>
+            <a href="#perjalanan" class="btn btn--secondary" id="hero-btn-secondary">
+              <span>Perjalanan Saya</span>
+              <i data-lucide="compass" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-hero">
+          <div class="portrait-frame">
+            <div class="portrait-frame__backdrop" aria-hidden="true"></div>
+            <div class="portrait-frame__image-wrap">
+              <img
+                id="hero-photo"
+                src="assets/images/profile-placeholder.svg"
+                alt="Foto profil Iqbal Adityajaya"
+                class="portrait-frame__image"
+                width="480"
+                height="560"
+              >
+            </div>
+            <div class="portrait-badge">
+              <span class="portrait-badge__dot" aria-hidden="true"></span>
+              <span class="portrait-badge__text" id="hero-badge-text">Universitas Insan Pembangunan Indonesia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#tentang" class="scroll-indicator" aria-label="Gulir ke bagian Tentang Saya">
+        <span class="scroll-indicator__text">Scroll</span>
+        <span class="scroll-indicator__line" aria-hidden="true"></span>
+      </a>
+
+      <!-- Decorative Organic Ocean Waves -->
+      <div class="ocean-wave ocean-wave--hero" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" focusable="false">
+          <path class="wave-layer wave-layer--back" d="M0,48 C240,104 480,10 720,56 C960,102 1200,26 1440,64 L1440,120 L0,120 Z"></path>
+          <path class="wave-layer wave-layer--front" d="M0,74 C280,26 560,112 860,64 C1120,22 1300,66 1440,80 L1440,120 L0,120 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. TENTANG SAYA -->
+    <section id="tentang" class="section section--surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Tentang Saya</span>
+          <h2 class="section-title" id="about-title">More Than Just a Name.</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-narrative reveal">
+            <div class="about-paragraphs" id="about-paragraphs"></div>
+            <p class="about-context-note" id="about-context-note"></p>
+          </div>
+
+          <aside class="about-facts reveal" aria-label="Informasi identitas pribadi">
+            <dl class="facts-list" id="about-facts-list"></dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KONSEP DIRI (Bagian Utama Komunikasi Profesional) -->
+    <section id="konsep-diri" class="section section--mist">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Komunikasi Profesional</span>
+          <h2 class="section-title" id="self-concept-title">Konsep Diri &amp; Refleksi Pribadi</h2>
+          <p class="section-lead" id="self-concept-lead"></p>
+        </div>
+
+        <!-- How I See Myself & My Personality -->
+        <div class="reflection-pair">
+          <article class="editorial-block reveal">
+            <div class="editorial-block__head">
+              <span class="editorial-block__icon" aria-hidden="true">
+                <i data-lucide="eye"></i>
+              </span>
+              <div>
+                <span class="editorial-block__kicker">Refleksi Diri</span>
+                <h3 class="editorial-block__title" id="how-see-title">How I See Myself</h3>
+              </div>
+            </div>
+            <div class="editorial-block__body" id="how-see-body"></div>
+          </article>
+
+          <article class="editorial-block reveal">
+            <div class="editorial-block__head">
+              <span class="editorial-block__icon" aria-hidden="true">
+                <i data-lucide="user-check"></i>
+              </span>
+              <div>
+                <span class="editorial-block__kicker">Karakter &amp; Pembawaan</span>
+                <h3 class="editorial-block__title" id="personality-title">My Personality</h3>
+              </div>
+            </div>
+            <div class="editorial-block__body" id="personality-body"></div>
+          </article>
+        </div>
+
+        <!-- My Strengths & Areas for Improvement -->
+        <div class="traits-comparison">
+          <article class="trait-column reveal">
+            <div class="trait-column__head">
+              <h3 class="trait-column__title" id="strengths-title">My Strengths</h3>
+              <p class="trait-column__subtitle" id="strengths-subtitle"></p>
+            </div>
+            <ul class="trait-list" id="strengths-list"></ul>
+          </article>
+
+          <article class="trait-column trait-column--growth reveal">
+            <div class="trait-column__head">
+              <h3 class="trait-column__title" id="improvement-title">Areas for Improvement</h3>
+              <p class="trait-column__subtitle" id="improvement-subtitle"></p>
+            </div>
+            <ul class="trait-list" id="improvement-list"></ul>
+          </article>
+        </div>
+
+        <!-- Personal Values -->
+        <div class="values-block reveal">
+          <div class="values-block__header">
+            <h3 class="values-block__title" id="values-title">Personal Values</h3>
+            <p class="values-block__subtitle" id="values-subtitle"></p>
+          </div>
+          <div class="values-grid" id="values-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. KOMUNIKASI PROFESIONAL -->
+    <section id="komunikasi" class="section section--surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Komunikasi</span>
+          <h2 class="section-title" id="comm-title">Komunikasi Profesional</h2>
+          <p class="section-lead" id="comm-lead"></p>
+        </div>
+
+        <blockquote class="comm-highlight reveal" id="comm-highlight"></blockquote>
+
+        <div class="comm-grid" id="comm-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. MY JOURNEY & SKILLS / INTERESTS -->
+    <section id="perjalanan" class="section section--mist">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Perjalanan &amp; Kompetensi</span>
+          <h2 class="section-title" id="journey-title">My Journey</h2>
+          <p class="section-lead" id="journey-lead"></p>
+        </div>
+
+        <div class="timeline" id="journey-timeline"></div>
+
+        <!-- Skills & Interests Subsection -->
+        <div class="skills-subsection" id="keahlian">
+          <div class="skills-subsection__header reveal">
+            <span class="section-tag">Keahlian &amp; Minat</span>
+            <h3 class="skills-subsection__title" id="skills-title">Skills &amp; Interests</h3>
+            <p class="skills-subsection__lead" id="skills-lead"></p>
+          </div>
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PERSONAL GALLERY -->
+    <section id="galeri" class="section section--surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Dokumentasi</span>
+          <h2 class="section-title" id="gallery-title">Personal Gallery</h2>
+          <p class="section-lead" id="gallery-lead"></p>
+        </div>
+
+        <div class="gallery-filters reveal" role="group" aria-label="Filter kategori galeri" id="gallery-filters"></div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. MY FUTURE GOALS -->
+    <section id="tujuan" class="section goals-section">
+      <div class="ocean-wave ocean-wave--top" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none" focusable="false">
+          <path d="M0,44 C320,92 640,0 960,48 C1180,82 1340,36 1440,24 L1440,0 L0,0 Z"></path>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header section-header--light reveal">
+          <span class="section-tag section-tag--light">Masa Depan</span>
+          <h2 class="section-title section-title--light" id="goals-title">My Future Goals</h2>
+          <p class="section-lead section-lead--light" id="goals-lead"></p>
+        </div>
+
+        <div class="goals-quote-card reveal">
+          <span class="goals-quote-card__label" id="goals-motto-label">Personal Motto</span>
+          <blockquote class="goals-quote-card__text" id="goals-quote"></blockquote>
+        </div>
+
+        <div class="goals-grid" id="goals-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo brand-logo--footer" id="footer-logo">iqbal.</a>
+        <p class="footer-name" id="footer-fullname">Iqbal Adityajaya</p>
+        <p class="footer-meta" id="footer-course-info"></p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigasi ringkas footer">
+        <ul class="footer-nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#konsep-diri">Konsep Diri</a></li>
+          <li><a href="#komunikasi">Komunikasi</a></li>
+          <li><a href="#perjalanan">Perjalanan</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#tujuan">Tujuan</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-actions">
+        <div class="social-links" id="footer-socials" aria-label="Media sosial"></div>
+        <a href="#home" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas halaman">
+          <i data-lucide="arrow-up" aria-hidden="true"></i>
+          <span>Ke Atas</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> <span id="footer-copy-name">Iqbal Adityajaya</span>. Disusun untuk mata kuliah Komunikasi Profesional.
+      </p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR GALLERY -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+    hidden
+  >
+    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox__dialog">
+      <button
+        type="button"
+        class="lightbox__close"
+        id="lightbox-close"
+        aria-label="Tutup pratinjau foto"
+      >
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+
+      <button
+        type="button"
+        class="lightbox__nav lightbox__nav--prev"
+        id="lightbox-prev"
+        aria-label="Foto sebelumnya"
+      >
+        <i data-lucide="chevron-left" aria-hidden="true"></i>
+      </button>
+
+      <figure class="lightbox__figure" id="lightbox-figure">
+        <img src="" alt="" id="lightbox-img" class="lightbox__img">
+        <figcaption class="lightbox__meta">
+          <span class="lightbox__category" id="lightbox-category"></span>
+          <p class="lightbox__caption" id="lightbox-caption"></p>
+          <span class="lightbox__counter" id="lightbox-counter"></span>
+        </figcaption>
+      </figure>
+
+      <button
+        type="button"
+        class="lightbox__nav lightbox__nav--next"
+        id="lightbox-next"
+        aria-label="Foto berikutnya"
+      >
+        <i data-lucide="chevron-right" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</body>
+</html>

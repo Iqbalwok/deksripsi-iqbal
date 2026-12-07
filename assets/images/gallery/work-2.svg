@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="w2" x1="0" y1="600" x2="800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071D35"/>
+      <stop offset="100%" stop-color="#126B9A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#w2)"/>
+  <circle cx="240" cy="285" r="24" fill="#63D8ED"/>
+  <circle cx="400" cy="205" r="28" fill="#F0F8FC"/>
+  <circle cx="560" cy="285" r="24" fill="#63D8ED"/>
+  <circle cx="400" cy="365" r="24" fill="#159BC2" stroke="#63D8ED" stroke-width="3"/>
+  <path d="M262 273L375 217M425 217L538 273M262 297L375 353M425 353L538 297M400 233V341" stroke="#63D8ED" stroke-opacity="0.7" stroke-width="3"/>
+  <rect x="72" y="76" width="106" height="36" rx="18" fill="#63D8ED" fill-opacity="0.18" stroke="#63D8ED" stroke-opacity="0.4"/>
+  <text x="125" y="99" text-anchor="middle" fill="#F0F8FC" font-family="system-ui, sans-serif" font-size="14" font-weight="600">WORK</text>
+  <text x="72" y="520" fill="#F0F8FC" font-family="system-ui, sans-serif" font-size="22" font-weight="600">Jaringan &amp; Infrastruktur IT</text>
+  <text x="72" y="548" fill="#B8DFF0" font-family="system-ui, sans-serif" font-size="15">Placeholder foto infrastruktur — ganti di assets/images/gallery/</text>
+</svg>

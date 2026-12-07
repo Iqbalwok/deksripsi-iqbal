@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="p1" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071D35"/>
+      <stop offset="50%" stop-color="#0C3559"/>
+      <stop offset="100%" stop-color="#126B9A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p1)"/>
+  <circle cx="590" cy="170" r="95" fill="#63D8ED" fill-opacity="0.16"/>
+  <circle cx="590" cy="170" r="52" fill="#63D8ED" fill-opacity="0.22"/>
+  <path d="M0 395C140 345 270 430 410 388C540 348 670 365 800 398V600H0V395Z" fill="#159BC2" fill-opacity="0.34"/>
+  <path d="M0 455C180 415 320 485 490 445C620 415 720 428 800 450V600H0V455Z" fill="#071D35" fill-opacity="0.52"/>
+  <rect x="72" y="76" width="134" height="36" rx="18" fill="#63D8ED" fill-opacity="0.18" stroke="#63D8ED" stroke-opacity="0.4"/>
+  <text x="139" y="99" text-anchor="middle" fill="#F0F8FC" font-family="system-ui, sans-serif" font-size="14" font-weight="600">PERSONAL</text>
+  <text x="72" y="520" fill="#F0F8FC" font-family="system-ui, sans-serif" font-size="22" font-weight="600">Ruang Refleksi Pribadi</text>
+  <text x="72" y="548" fill="#B8DFF0" font-family="system-ui, sans-serif" font-size="15">Placeholder foto pribadi — ganti di assets/images/gallery/</text>
+</svg>

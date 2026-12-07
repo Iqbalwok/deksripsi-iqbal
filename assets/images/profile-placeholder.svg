@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none" role="img" aria-label="Placeholder foto profil Iqbal Adityajaya">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="480" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C3559"/>
+      <stop offset="55%" stop-color="#126B9A"/>
+      <stop offset="100%" stop-color="#159BC2"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="360" x2="480" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#63D8ED" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#071D35" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="silhouetteGrad" x1="240" y1="150" x2="240" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F8FC" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#63D8ED" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="560" fill="url(#bgGrad)"/>
+  <circle cx="390" cy="105" r="78" fill="#63D8ED" fill-opacity="0.12"/>
+  <circle cx="95" cy="175" r="46" fill="#FFFFFF" fill-opacity="0.08"/>
+  <path d="M0 390C85 350 155 420 245 395C335 370 405 340 480 378V560H0V390Z" fill="url(#waveGrad)"/>
+  <path d="M0 440C95 410 175 468 270 442C355 418 420 408 480 432V560H0V440Z" fill="#071D35" fill-opacity="0.42"/>
+  <circle cx="240" cy="212" r="58" fill="url(#silhouetteGrad)"/>
+  <path d="M132 426C132 355 180 304 240 304C300 304 348 355 348 426V444H132V426Z" fill="url(#silhouetteGrad)"/>
+  <rect x="92" y="468" width="296" height="44" rx="22" fill="#071D35" fill-opacity="0.58" stroke="#63D8ED" stroke-opacity="0.4"/>
+  <text x="240" y="495" text-anchor="middle" fill="#F0F8FC" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="0.04em">Ganti dengan Foto Profil Anda</text>
+</svg>
